@@ -1,99 +1,68 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:020617,45:172554,100:2563EB&text=YASH%20VISHWAKARMA&fontSize=46&fontColor=FFFFFF&fontAlignY=40&desc=INFORMATION%20TECHNOLOGY%20STUDENT%20%7C%20INDIA&descSize=14&descAlignY=61&animation=fadeIn" alt="Yash Vishwakarma profile banner"/>
+# **YASH VISHWAKARMA**
+### **Information Technology Student 路 India**
 
-<br/>
+<br />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Technology+Enthusiast;Software+Development;Building+Through+Code;Learning+%7C+Exploring+%7C+Creating" alt="Professional introduction"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:020617,50:0F172A,100:2563EB&text=YASH%20VISHWAKARMA&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=BUILDING%20PRACTICAL%20SOFTWARE%20%7C%20EXPLORING%20SYSTEMS&descSize=13&descAlignY=60&animation=fadeIn" alt="Yash Vishwakarma Header Banner" />
 
-<br/><br/>
+<br />
 
-<a href="https://github.com/dvyash">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://www.linkedin.com/in/yash-vishwakarma-744940407/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://www.instagram.com/__v_i_c_k_k_y__/">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Software+Development+%26+Problem+Solving;Exploring+Systems+%26+Emerging+Tech;Turning+Ideas+Into+Working+Projects" alt="Yash Vishwakarma Tagline Animation" />
 
-<br/><br/>
+<br /><br />
 
-INNOVATION · DEVELOPMENT · CONTINUOUS LEARNING
+[![GitHub Profile](https://img.shields.io/badge/GitHub-@dvyash-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dvyash)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yash-vishwakarma-744940407/)
+[![Instagram](https://img.shields.io/badge/Instagram-__v_i_c_k_k_y__-E1306C?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/__v_i_c_k_k_y__/)
+
+<br />
+
+**INNOVATION** 路 **SOFTWARE DEVELOPMENT** 路 **CONTINUOUS GROWTH**
 
 </div>
 
-01 — ABOUT ME
-Yash Vishwakarma
+---
 
-Information Technology Student | India
+## **01 | ABOUT ME**
 
-I am an Information Technology student passionate about exploring technology, understanding software systems, and developing practical solutions.
+> **Core Philosophy:** *Learn deeply, build practically, and ship real solutions.*
 
-I use GitHub as a platform to document my work, experiment with technical concepts, and turn ideas into functional projects.
+I am **Yash Vishwakarma**, an **Information Technology student from India** focused on understanding how software systems work and turning technical concepts into practical projects. I use GitHub to document my learning journey, experiment with tools and workflows, and organize hands-on repositories.
 
-My approach revolves around continuous learning, practical implementation, and technical growth.
+| Field | Details |
+| :--- | :--- |
+| **Full Name** | **Yash Vishwakarma** |
+| **Domain** | **Information Technology** |
+| **Location** | **India** |
+| **GitHub** | [**@dvyash**](https://github.com/dvyash) |
+| **All Repositories** | [**Browse Repositories**](https://github.com/dvyash?tab=repositories) |
+| **LinkedIn** | [**Yash Vishwakarma on LinkedIn**](https://www.linkedin.com/in/yash-vishwakarma-744940407/) |
+| **Instagram** | [**@__v_i_c_k_k_y__**](https://www.instagram.com/__v_i_c_k_k_y__/) |
 
-<br/>
+---
 
-PROFILE	DETAILS
-Name	Yash Vishwakarma
-Education	Information Technology
-Location	India
-GitHub	@dvyash
-Repositories	Explore my repositories
-02 — WHAT I FOCUS ON
+## **02 | CORE FOCUS AREAS**
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| Focus Area | What I Work On |
+| :--- | :--- |
+| **SOFTWARE DEVELOPMENT** | Designing and building practical, reliable software solutions step by step. |
+| **PROGRAMMING FUNDAMENTALS** | Strengthening core logic, clean code habits, and structured problem solving. |
+| **SYSTEMS & TECH EXPLORATION** | Investigating operating systems, developer tools, and new technologies. |
+| **HANDS-ON PROJECTS** | Converting ideas into testable, documented repositories on GitHub. |
 
-SOFTWARE DEVELOPMENT
+---
 
-Exploring development concepts and building practical software solutions.
+## **03 | FEATURED REPOSITORY**
 
-</td>
-<td width="50%" valign="top">
+### **REDMI 9 UNLOCK FEATURES**
+`ANDROID CUSTOMIZATION` 路 `DEVICE FEATURES` 路 `MAGISK WORKFLOWS`
 
-PROGRAMMING
+A focused project aimed at unlocking additional device features and customization options for **Redmi 9** and **Redmi 9 Prime**.
 
-Improving coding fundamentals and problem-solving abilities.
+* **Feature Customization:** Unlocks extended device capabilities beyond stock settings.
+* **Compatibility Awareness:** Built around specific hardware models and supported software builds.
+* **Modular Approach:** Relies on structured **Magisk**-based customization steps.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-TECHNOLOGY EXPLORATION
-
-Understanding tools, systems, and emerging technologies.
-
-</td>
-<td width="50%" valign="top">
-
-PRACTICAL PROJECTS
-
-Applying technical knowledge through hands-on implementation.
-
-</td>
-</tr>
-</table>
-
-03 — FEATURED PROJECT
-REDMI 9 UNLOCK FEATURES
-
-ANDROID CUSTOMIZATION · DEVICE FEATURES
-
-A project focused on unlocking additional features on Redmi 9 and Redmi 9 Prime devices.
-
-Project highlights
-
-Advanced feature customization.
-Device and software compatibility requirements.
-Magisk-based implementation.
-
-<div align="left">
-
-<a href="https://github.com/dvyash/Redmi-9-Unlock-Features-">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View Redmi
+[![Open Redmi 9 Unlock Features](https://img.shields.io/badge/OPEN%20REPOSITORY-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dvyash/Redmi-9-Unlock-Features-)
