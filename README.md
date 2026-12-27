@@ -1,49 +1,67 @@
-<!-- HEADER -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:09090B,50:111827,100:172554&text=YASH%20VISHWAKARMA&fontSize=42&fontColor=FFFFFF&fontAlignY=42&desc=INFORMATION%20TECHNOLOGY%20%7C%20SOFTWARE%20DEVELOPMENT&descSize=13&descAlignY=65&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=200&color=0:050505,50:111827,100:1E3A8A&text=YASH%20VISHWAKARMA&fontSize=43&fontColor=FFFFFF&fontAlignY=40&desc=SOFTWARE%20DEVELOPMENT%20%7C%20INFORMATION%20TECHNOLOGY&descSize=13&descAlignY=62&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=600&lines=Exploring+Technology.;Building+Through+Code.;Learning.+Experimenting.+Improving." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Exploring+Technology.;Building+Through+Code.;Learning.+Experimenting.+Improving." />
 
-GitHub  ·  LinkedIn  ·  Instagram
+<br/>
+
+<a href="https://github.com/dvyash">
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/yash-vishwakarma-744940407/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://www.instagram.com/__v_i_c_k_k_y__/">
+<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
 
 </div>
 
-About
+About Me
 
-I’m Yash Vishwakarma, an Information Technology student from India with an interest in software development and technology.
+I'm Yash Vishwakarma, an Information Technology student from India interested in software development, programming, and emerging technologies.
 
-I use GitHub to document my work, experiment with technical concepts, explore solutions, and build practical projects.
-
-My approach is centered around continuous learning, technical curiosity, and improving through hands-on development.
+I use GitHub to explore technical concepts, experiment with ideas, and develop practical projects.
 
 Current Focus
-Exploring software development and programming concepts.
-Understanding how technologies work under the hood.
-Developing practical technical projects.
-Improving problem-solving and implementation skills.
-Selected Work
-
-Redmi 9 Unlock Features
-
-A repository focused on Redmi 9 unlock-related features and technical exploration.
-
-View Repository →
-
-GitHub Analytics
+Software development and programming.
+Exploring modern technologies.
+Practical implementation and problem-solving.
+Continuous technical improvement.
+Featured Project
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=dvyash&show_icons=true&hide_border=true&bg_color=09090B&title_color=60A5FA&icon_color=60A5FA&text_color=E5E7EB&include_all_commits=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dvyash&layout=compact&hide_border=true&bg_color=09090B&title_color=60A5FA&text_color=E5E7EB" />
-
-<img width="70%" src="https://streak-stats.demolab.com?user=dvyash&hide_border=true&background=09090B&ring=60A5FA&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=E5E7EB&dates=9CA3AF" />
+<a href="https://github.com/dvyash/Redmi-9-Unlock-Features-">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=dvyash&repo=Redmi-9-Unlock-Features-&theme=github_dark&hide_border=true" />
+</a>
 
 </div>
 
-Contribution Activity
+Technology & Development
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=github,vscode,git,linux&theme=dark" />
+
+</div>
+
+GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=dvyash&show_icons=true&hide_border=true&bg_color=09090B&title_color=60A5FA&icon_color=60A5FA&text_color=E5E7EB" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dvyash&layout=compact&hide_border=true&bg_color=09090B&title_color=60A5FA&text_color=E5E7EB" />
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=dvyash&hide_border=true&background=09090B&ring=60A5FA&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=E5E7EB&dates=9CA3AF" />
+
+</div>
+
+Contribution Graph
 
 <div align="center">
 
@@ -51,24 +69,28 @@ Contribution Activity
 
 </div>
 
-Connect
+Connect With Me
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/yash-vishwakarma-744940407/">
-<img src="https://img.shields.io/badge/LinkedIn-Professional%20Network-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+<a href="https://github.com/dvyash" target="_blank">
+<img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" />
 </a>
-<a href="https://github.com/dvyash">
-<img src="https://img.shields.io/badge/GitHub-dvyash-181717?style=flat-square&logo=github&logoColor=white" />
+&nbsp;&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/yash-vishwakarma-744940407/" target="_blank">
+<img src="https://skillicons.dev/icons?i=linkedin" width="48" height="48" alt="LinkedIn" />
 </a>
-<a href="https://www.instagram.com/__v_i_c_k_k_y__/">
-<img src="https://img.shields.io/badge/Instagram-Profile-E4405F?style=flat-square&logo=instagram&logoColor=white" />
+&nbsp;&nbsp;&nbsp;
+<a href="https://www.instagram.com/__v_i_c_k_k_y__/" target="_blank">
+<img src="https://cdn.simpleicons.org/instagram/E4405F" width="48" height="48" alt="Instagram" />
 </a>
 
-</div>
+<br/>
 
-<div align="center">
+GitHub · LinkedIn · Instagram
 
-© Yash Vishwakarma
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=dvyash&style=flat-square&color=2563EB&label=PROFILE+VIEWS" />
 
 </div>
