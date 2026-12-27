@@ -1,48 +1,30 @@
-<div align="center">
+Yash Vishwakarma
 
-# [Your Name]
+Information Technology Student | Software Development & Technology
 
-**Software Engineer · Building Reliable & Scalable Systems**
+India
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=dvyash&theme=dark&hide_border=true)](https://git.io/streak-stats)
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dvyash&layout=compact&theme=dark&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
+Profile
 
-</div>
+I am an Information Technology student interested in software development and emerging technologies. My GitHub serves as a space to document technical work, explore ideas, and develop practical solutions through code.
 
----
+I value clean implementation, continuous technical growth, and building projects that solve real problems.
 
-## About
+Areas of Interest
+Software Development
+Programming & Problem Solving
+Exploring Modern Technologies
+Projects
+Project	Description
+Redmi 9 Unlock Features	Advanced feature customization for Redmi 9 devices.
+GitHub Activity
 
-- Focus areas: **[Primary Stack / Domain]**
-- Currently exploring: **[Current Learning / Architecture Focus]**
-- Open to collaboration on **[Open Source / Engineering Projects]**
-- Connect: **[Email]** · **[LinkedIn]** · **[Portfolio]**
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=dvyash&show_icons=true&hide_border=true&theme=transparent" height="160" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dvyash&layout=compact&hide_border=true&theme=transparent" height="160" />
+</p>
 
----
-
-## Technical Stack
-
-| Area | Tools & Technologies |
-| :--- | :--- |
-| **Languages** | [e.g., TypeScript, Python, Go, C++] |
-| **Frontend** | [e.g., React, Next.js, Tailwind CSS] |
-| **Backend & APIs** | [e.g., Node.js, FastAPI, PostgreSQL, Redis] |
-| **Infrastructure & Tooling** | [e.g., Git, Docker, Linux, CI/CD] |
-
----
-
-## Selected Projects
-
-- **[Project 1](https://github.com/dvyash/project-1)** — [Concise summary of problem solved, stack, and impact.]
-- **[Project 2](https://github.com/dvyash/project-2)** — [Concise summary of problem solved, stack, and impact.]
-- **[Project 3](https://github.com/dvyash/project-3)** — [Concise summary of problem solved, stack, and impact.]
-
----
-
-## GitHub Activity
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dvyash&show_icons=true&theme=dark&hide_border=true)
-
-</div>
+Contact
+GitHub: @dvyash
+LinkedIn: Yash Vishwakarma
+Instagram: @v_i_c_k_k_y
