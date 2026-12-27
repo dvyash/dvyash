@@ -14,7 +14,7 @@
 
 <br />
 
-**INNOVATION** · **SOFTWARE DEVELOPMENT** · **CONTINUOUS GROWTH**
+**INNOVATION** 路 **SOFTWARE DEVELOPMENT** 路 **CONTINUOUS GROWTH**
 
 </div>
 
@@ -49,10 +49,23 @@ An **Information Technology student from India** focused on understanding how so
 
 ---
 
-## **03 | FEATURED PROJECT**
+## **03 | FEATURED PROJECTS**
+
+### **VELA.AI**
+`AI & INTELLIGENT WORKFLOWS` 路 `APPLICATION DEVELOPMENT` 路 `PRACTICAL AUTOMATION`
+
+A featured project focused on intelligent workflows, modern software building, and practical utility.
+
+* **Core Focus:** Combines clean application structure with smart, task-oriented capabilities.
+* **Hands-On Engineering:** Built and iterated as a dedicated repository on GitHub.
+* **Active Showcase:** Highlighted as a key software project alongside system customization work.
+
+[View vela.ai on GitHub](https://github.com/dvyash/vela.ai)
+
+---
 
 ### **REDMI 9 UNLOCK FEATURES**
-`ANDROID CUSTOMIZATION` · `DEVICE FEATURES` · `MAGISK WORKFLOWS`
+`ANDROID CUSTOMIZATION` 路 `DEVICE FEATURES` 路 `MAGISK WORKFLOWS`
 
 A focused project aimed at unlocking additional device features and customization options for **Redmi 9** and **Redmi 9 Prime**.
 
@@ -60,4 +73,4 @@ A focused project aimed at unlocking additional device features and customizatio
 * **Compatibility Awareness:** Built around specific hardware models and supported software builds.
 * **Modular Approach:** Relies on structured **Magisk**-based customization steps.
 
-[View Repository on GitHub](https://github.com/dvyash/Redmi-9-Unlock-Features-)
+[View Redmi 9 Unlock Features on GitHub](https://github.com/dvyash/Redmi-9-Unlock-Features-)
