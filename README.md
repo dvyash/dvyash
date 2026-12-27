@@ -1,50 +1,48 @@
 <div align="center">
 
-# Hi there, I'm [Your Name] 👋
+# [Your Name]
 
-### Software Developer | Problem Solver | Tech Enthusiast
+**Software Engineer · Building Reliable & Scalable Systems**
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=dvyash&theme=dark&hide_border=true)](https://git.io/streak-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dvyash&layout=compact&theme=dark&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dvyash&layout=compact&theme=dark&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About
 
-- 🌱 Currently learning & building scalable applications with **[Primary Language / Framework]**
-- 👯 Looking to collaborate on **open-source projects**, **web/app development**, and **interesting tech ideas**
-- 💬 Ask me about **[Topic 1]**, **[Topic 2]**, or **[Topic 3]**
-- 📫 Reach me at: **[your.email@example.com]** | [LinkedIn](https://linkedin.com/in/your-profile)
+- Focus areas: **[Primary Stack / Domain]**
+- Currently exploring: **[Current Learning / Architecture Focus]**
+- Open to collaboration on **[Open Source / Engineering Projects]**
+- Connect: **[Email]** · **[LinkedIn]** · **[Portfolio]**
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## Technical Stack
 
-| Category | Technologies |
+| Area | Tools & Technologies |
 | :--- | :--- |
-| **Languages** | JavaScript, TypeScript, Python, C++, Java |
-| **Frontend** | HTML5, CSS3, React, Next.js, Tailwind CSS |
-| **Backend** | Node.js, Express, REST APIs, SQL / NoSQL |
-| **Tools & DevOps** | Git, GitHub, Docker, Linux, VS Code |
-
-*(Apne actual stack ke hisaab se in rows ko update kar lein.)*
+| **Languages** | [e.g., TypeScript, Python, Go, C++] |
+| **Frontend** | [e.g., React, Next.js, Tailwind CSS] |
+| **Backend & APIs** | [e.g., Node.js, FastAPI, PostgreSQL, Redis] |
+| **Infrastructure & Tooling** | [e.g., Git, Docker, Linux, CI/CD] |
 
 ---
 
-## 🚀 Featured Projects
+## Selected Projects
 
-- **[Project Name 1](https://github.com/dvyash/project-1)** — *Short one-line description of what it does and what stack you used.*
-- **[Project Name 2](https://github.com/dvyash/project-2)** — *Short one-line description of what it does and what stack you used.*
-- **[Project Name 3](https://github.com/dvyash/project-3)** — *Short one-line description of what it does and what stack you used.*
+- **[Project 1](https://github.com/dvyash/project-1)** — [Concise summary of problem solved, stack, and impact.]
+- **[Project 2](https://github.com/dvyash/project-2)** — [Concise summary of problem solved, stack, and impact.]
+- **[Project 3](https://github.com/dvyash/project-3)** — [Concise summary of problem solved, stack, and impact.]
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Activity
 
 <div align="center">
 
-![dvyash's GitHub stats](https://github-readme-stats.vercel.app/api?username=dvyash&show_icons=true&theme=dark&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dvyash&show_icons=true&theme=dark&hide_border=true)
 
 </div>
