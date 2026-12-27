@@ -1,10 +1,12 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,45:172554,100:2563EB&text=YASH%20VISHWAKARMA&fontSize=43&fontColor=FFFFFF&fontAlignY=40&desc=INFORMATION%20TECHNOLOGY%20%7C%20SOFTWARE%20DEVELOPMENT&descSize=13&descAlignY=60&animation=fadeIn" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Exploring+Technology+%26+Innovation;Building+Practical+Projects;Learning+Through+Development;Turning+Ideas+Into+Reality" alt="Typing SVG" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:020617,45:172554,100:2563EB&text=YASH%20VISHWAKARMA&fontSize=46&fontColor=FFFFFF&fontAlignY=40&desc=INFORMATION%20TECHNOLOGY%20STUDENT%20%7C%20INDIA&descSize=14&descAlignY=61&animation=fadeIn" alt="Yash Vishwakarma profile banner"/>
 
 <br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Technology+Enthusiast;Software+Development;Building+Through+Code;Learning+%7C+Exploring+%7C+Creating" alt="Professional introduction"/>
+
+<br/><br/>
 
 <a href="https://github.com/dvyash">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
@@ -16,112 +18,82 @@
 <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 
+<br/><br/>
+
+INNOVATION · DEVELOPMENT · CONTINUOUS LEARNING
+
 </div>
 
-01. ABOUT ME
+01 — ABOUT ME
 Yash Vishwakarma
 
 Information Technology Student | India
 
-I am an Information Technology student interested in software development, programming, and modern technologies.
+I am an Information Technology student passionate about exploring technology, understanding software systems, and developing practical solutions.
 
-I use GitHub as my development workspace to explore technical concepts, experiment with ideas, and build practical projects.
+I use GitHub as a platform to document my work, experiment with technical concepts, and turn ideas into functional projects.
 
-My focus is on developing strong technical foundations, improving problem-solving abilities, and creating meaningful solutions through code.
+My approach revolves around continuous learning, practical implementation, and technical growth.
 
-02. AREAS OF INTEREST
+<br/>
+
+PROFILE	DETAILS
+Name	Yash Vishwakarma
+Education	Information Technology
+Location	India
+GitHub	@dvyash
+Repositories	Explore my repositories
+02 — WHAT I FOCUS ON
 
 <table>
 <tr>
-<td width="50%" align="center">
+<td width="50%" valign="top">
 
 SOFTWARE DEVELOPMENT
 
-Exploring software solutions and development concepts.
+Exploring development concepts and building practical software solutions.
 
 </td>
-<td width="50%" align="center">
+<td width="50%" valign="top">
 
 PROGRAMMING
 
-Strengthening coding and problem-solving skills.
+Improving coding fundamentals and problem-solving abilities.
 
 </td>
 </tr>
 <tr>
-<td width="50%" align="center">
+<td width="50%" valign="top">
 
-TECHNOLOGY
+TECHNOLOGY EXPLORATION
 
-Exploring modern tools and technologies.
+Understanding tools, systems, and emerging technologies.
 
 </td>
-<td width="50%" align="center">
+<td width="50%" valign="top">
 
-PROJECT DEVELOPMENT
+PRACTICAL PROJECTS
 
-Learning through practical implementation.
+Applying technical knowledge through hands-on implementation.
 
 </td>
 </tr>
 </table>
 
-03. FEATURED PROJECT
+03 — FEATURED PROJECT
+REDMI 9 UNLOCK FEATURES
 
-<div align="center">
+ANDROID CUSTOMIZATION · DEVICE FEATURES
+
+A project focused on unlocking additional features on Redmi 9 and Redmi 9 Prime devices.
+
+Project highlights
+
+Advanced feature customization.
+Device and software compatibility requirements.
+Magisk-based implementation.
+
+<div align="left">
 
 <a href="https://github.com/dvyash/Redmi-9-Unlock-Features-">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=dvyash&repo=Redmi-9-Unlock-Features-&theme=tokyonight&hide_border=true" alt="Redmi 9 Unlock Features"/>
-</a>
-
-EXPLORE PROJECT →
-
-</div>
-
-04. GITHUB STATISTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=dvyash&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dvyash&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
-
-<br/><br/>
-
-<img width="75%" src="https://github-readme-streak-stats-eight.vercel.app/?user=dvyash&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
-
-</div>
-
-05. CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=dvyash&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity"/>
-
-</div>
-
-06. CONNECT WITH ME
-
-<div align="center">
-
-<a href="https://github.com/dvyash">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/>
-</a>
-
-<a href="https://www.linkedin.com/in/yash-vishwakarma-744940407/">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile"/>
-</a>
-
-<a href="https://www.instagram.com/__v_i_c_k_k_y__/">
-<img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Profile"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=dvyash&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" alt="Profile Views"/>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:2563EB,50:172554,100:020617"/>
-
-</div>
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View Redmi
